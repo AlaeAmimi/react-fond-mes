@@ -1,0 +1,6 @@
+[
+  { "id": 1, "nom": "Caméra Sony", "categorie": "Vidéo" },
+  { "id": 2, "nom": "Trépied Manfrotto", "categorie": "Vidéo" },
+  { "id": 3, "nom": "Micro Rode", "categorie": "Son" },
+  { "id": 4, "nom": "Caméra Canon", "categorie": "Vidéo" }
+]
